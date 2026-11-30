@@ -24,6 +24,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
 
+  // Cambia en cada publicación, para que los navegadores no usen estilos viejos.
+  eleventyConfig.addGlobalData("version", String(Date.now()));
+
   eleventyConfig.addFilter("marca", marca);
   eleventyConfig.addFilter("plano", plano);
   eleventyConfig.addFilter("parrafos", (texto = "") =>
