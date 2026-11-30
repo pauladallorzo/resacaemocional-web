@@ -119,3 +119,5 @@ main[data-page="inicio"] #universo .tile img{aspect-ratio:3/2}
 footer{margin:0 max(6%,calc((100% - 1180px)/2));padding:30px 0;border-top:1px solid #263B4333}
 /* Título de la portada en celulares: tres renglones (La resaca / que deja / lo vivido.). En computadora quedan dos. */
 @media(max-width:760px){.hero h1 br{display:none}.hero h1 i{display:block}.hero h1{max-width:4em}}
+/* Footer en celulares: todo centrado, uno debajo del otro. */
+@media(max-width:760px){footer{flex-direction:column;justify-content:center;text-align:center;gap:14px;padding:32px 0}}
