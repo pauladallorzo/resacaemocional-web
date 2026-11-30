@@ -152,3 +152,9 @@ main[data-page="inicio"] #universo{background:#F2ECE3;padding-top:70px}
 @media(min-width:761px){main[data-page="cuaderno"] .postlist h3{font-size:clamp(32px,2.8vw,40px);margin:10px 0 8px}}
 main[data-page="cuaderno"] .postlist>a:last-child{padding-bottom:0}
 main.inner:not(.article)[data-page="cuaderno"] .editorial{padding-bottom:56px}
+/* Títulos que acompañan el scroll en las secciones de dos columnas (computadora). */
+@media(min-width:1000px){
+.inner:not(.article) .editorial:not(.cierre):not(.apilada):not(.manifiesto)>.eyebrow{position:sticky;top:110px;align-self:start}
+.inner:not(.article) .editorial:not(.cierre):not(.apilada):not(.manifiesto)>h2{position:sticky;top:110px;align-self:start}
+.inner:not(.article) .editorial:not(.cierre):not(.apilada):not(.manifiesto)>.eyebrow+h2{top:144px}
+}
