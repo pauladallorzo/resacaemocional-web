@@ -477,7 +477,7 @@ content:
       label: Enlace de arriba
       type: string
     - name: volver_abajo
-      label: Enlace de abajo
+      label: Enlace al texto anterior (abajo de la franja rosa)
       type: string
     - name: seguir
       label: Texto antes del título del siguiente artículo
