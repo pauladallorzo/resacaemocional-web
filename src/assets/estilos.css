@@ -121,3 +121,34 @@ footer{margin:0 max(6%,calc((100% - 1180px)/2));padding:30px 0;border-top:1px so
 @media(max-width:760px){.hero h1 br{display:none}.hero h1 i{display:block}.hero h1{max-width:4em}}
 /* Footer en celulares: todo centrado, uno debajo del otro. */
 @media(max-width:760px){footer{flex-direction:column;justify-content:center;text-align:center;gap:14px;padding:32px 0}}
+/* Tercera tanda de ajustes (30 nov 2026) */
+/* Secciones apiladas a todo el ancho: Escribir sin filtro y Mis manías de lectora. */
+main.inner:not(.article) .editorial.apilada{display:block}
+main.inner:not(.article) .editorial.apilada>h2{margin:12px 0 26px}
+main.inner:not(.article) .editorial.apilada>p{max-width:860px;margin:0 0 15px}
+.entries.lista.dos-columnas{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:70px;row-gap:36px;margin-top:34px}
+@media(max-width:760px){.entries.lista.dos-columnas{grid-template-columns:1fr;row-gap:28px}}
+/* Cierres centrados: azul en Escribir, beige en Leer. */
+main.inner:not(.article) .editorial.centrado{display:block;text-align:center;padding:90px 7%;background:#E8DFD2}
+main.inner:not(.article) .editorial.centrado>h2{margin:14px auto 30px;max-width:900px}
+main.inner:not(.article) .editorial.centrado>.more{display:inline-block;margin:0}
+main.inner:not(.article) .editorial.centrado.oscuro{background:#263B43;color:#E8DFD2}
+/* Sobre mí, Letra chica: cierre centrado, como una declaración. */
+main.inner:not(.article) .editorial.manifiesto{display:block;text-align:center;padding:100px 7%;background:#E8DFD2}
+main.inner:not(.article) .editorial.manifiesto>h2{margin:14px auto 32px}
+main.inner:not(.article) .editorial.manifiesto>p{max-width:560px;margin:0 auto 16px}
+main.inner:not(.article) .editorial.manifiesto>p.declaracion{max-width:900px;margin:56px auto 38px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(30px,3.6vw,52px);line-height:1.12}
+main.inner:not(.article) .editorial.manifiesto>.more{display:inline-block}
+@media(max-width:760px){main.inner:not(.article) .editorial.centrado,main.inner:not(.article) .editorial.manifiesto{padding:64px 7%}}
+/* Home: menos aire entre la introducción y Escribir/Leer, que pasan al beige claro. */
+main[data-page="inicio"] .intro{padding-bottom:70px}
+main[data-page="inicio"] #universo{background:#F2ECE3;padding-top:70px}
+@media(max-width:760px){main[data-page="inicio"] .intro{padding-bottom:50px}main[data-page="inicio"] #universo{padding-top:50px}}
+/* Subrayados: citas más literarias. */
+.banda-oscura .entries.citas{row-gap:52px;max-width:760px}
+.banda-oscura .citas .archive{font-size:clamp(25px,2.3vw,33px);line-height:1.3;margin:0 0 16px}
+.banda-oscura .citas .eyebrow{font-family:Montserrat,Arial,sans-serif;font-size:10px;letter-spacing:2.5px;opacity:.7;margin:0}
+/* Cuaderno abierto: títulos de los artículos más presentes y menos aire antes de la frase final. */
+@media(min-width:761px){main[data-page="cuaderno"] .postlist h3{font-size:clamp(32px,2.8vw,40px);margin:10px 0 8px}}
+main[data-page="cuaderno"] .postlist>a:last-child{padding-bottom:0}
+main.inner:not(.article)[data-page="cuaderno"] .editorial{padding-bottom:56px}

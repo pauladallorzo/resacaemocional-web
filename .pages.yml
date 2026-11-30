@@ -539,6 +539,10 @@ content:
       type: text
       description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
     - *id002
+    - name: cierre
+      label: Frase de cierre (grande, centrada)
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
     - name: enlace
       label: Texto del enlace
       type: string
