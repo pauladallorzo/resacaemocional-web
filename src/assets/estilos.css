@@ -45,3 +45,48 @@ body:not(.home) header .logo img{filter:none}
 .entries.una-columna{grid-template-columns:1fr;row-gap:30px}
 /* Bloques de cierre que son solo título y enlace: sin el aire extra de arriba, para que no queden huecos. */
 .editorial.cierre{padding-top:0}
+
+/* Ajustes pedidos por Paula (30 nov 2026) */
+/* Títulos más chicos en computadora, para que todo se vea más liviano. El celular queda como estaba. */
+@media(min-width:761px){
+h1{font-size:clamp(46px,5.2vw,78px)}
+h2{font-size:clamp(34px,3.5vw,50px)}
+h3{font-size:32px}
+.pagehero h1{font-size:clamp(44px,4.6vw,66px)}
+.article h1{font-size:clamp(40px,4.4vw,60px)}
+.entries h3,.postlist h3{font-size:28px}
+.entries.lista h3{font-size:25px}
+main[data-page="inicio"] #universo .tile h3{font-size:clamp(34px,3.2vw,46px)}
+main[data-page="inicio"] .pink h2,main[data-page="inicio"] .dark h2{font-size:clamp(30px,2.8vw,40px)}
+main[data-page="cuaderno"] .pull h2{font-size:clamp(28px,2.8vw,40px)}
+.banda-oscura .citas .archive{font-size:22px}
+}
+/* Cabecera: se esconde al bajar y reaparece al subir. */
+header{transition:transform .35s ease,background-color .3s ease,color .3s ease,box-shadow .3s ease}
+body.home header{position:fixed}
+body:not(.home) header{position:sticky;top:0;z-index:5}
+header.oculto{transform:translateY(-100%)}
+body.home header.solido{background:#E8DFD2;color:#263B43;padding-top:16px;padding-bottom:16px;box-shadow:0 1px 0 #263B4330}
+body.home header{z-index:5}
+/* Botón de menú (solo en celulares). */
+.menu-boton{display:none;background:none;border:0;padding:8px 0 8px 10px;margin:0;cursor:pointer;color:inherit}
+.menu-boton span{display:block;width:24px;height:1.5px;background:currentColor;margin:5px 0;transition:transform .3s ease,opacity .3s ease}
+header.abierto .menu-boton span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+header.abierto .menu-boton span:nth-child(2){opacity:0}
+header.abierto .menu-boton span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+@media(max-width:760px){
+header{align-items:center}
+.menu-boton{display:block}
+header nav{display:none;position:absolute;top:100%;left:0;right:0;max-width:none;flex-direction:column;gap:0;padding:8px 5% 22px;background:#E8DFD2;color:#263B43;font-size:12px;letter-spacing:2px;box-shadow:0 1px 0 #263B4330}
+header nav a{padding:13px 0;border-bottom:1px solid #263B431f}
+header nav a:last-child{border-bottom:0}
+header nav a:hover{border-bottom:1px solid #263B431f}
+header.abierto nav{display:flex}
+}
+/* Flecha de los enlaces: una línea fina que se corre un poco al pasar el mouse. */
+.more::after,.more.volver::before{content:"";display:inline-block;width:18px;height:9px;vertical-align:middle;position:relative;top:-1px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 9'%3E%3Cpath d='M0 4.5h17M13 .7l3.8 3.8L13 8.3' fill='none' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E") no-repeat center/contain;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 9'%3E%3Cpath d='M0 4.5h17M13 .7l3.8 3.8L13 8.3' fill='none' stroke='%23000' stroke-width='1'/%3E%3C/svg%3E") no-repeat center/contain;transition:transform .25s ease}
+.more::after{margin-left:10px}
+.more:hover::after{transform:translateX(4px)}
+.more.volver::after{content:none}
+.more.volver::before{margin-right:10px;transform:scaleX(-1)}
+.more.volver:hover::before{transform:scaleX(-1) translateX(4px)}

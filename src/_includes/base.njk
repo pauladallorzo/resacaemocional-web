@@ -29,7 +29,34 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"datePublished":"{{ page.date | fechaISO }}","inLanguage":"es","author":{"@type":"Person","name":"Paula"},"publisher":{"@type":"Organization","name":"{{ sitio.nombre }}"}}</script>
 {%- endif %}
 </head>
-<body{% if enInicio %} class="home"{% endif %}><header><a class="logo" href="{{ '#inicio' if enInicio else '/' }}"><img alt="{{ sitio.nombre }}" src="{{ '/assets/logo-cabecera.png' if enInicio else '/assets/logo-pie.png' }}" width="170"/></a><nav>{% for m in sitio.menu %}<a href="{{ m.enlace }}"{% if m.enlace == page.url %} aria-current="page"{% endif %}>{{ m.texto }}</a>{% endfor %}</nav></header>{{ content | safe }}<footer><a class="logo" href="{{ '#inicio' if enInicio else '/' }}"><img alt="{{ sitio.nombre }}" src="/assets/logo-pie.png" width="170" loading="lazy"/></a><span>{{ sitio.pie.frase }}{% if sitio.pie.frase and sitio.pie.derechos %}<br/>{% endif %}{{ sitio.pie.derechos | conAnio }}</span><a href="{{ '#inicio' if enInicio else '#' }}">{{ sitio.pie.volver_arriba }}</a></footer>
+<body{% if enInicio %} class="home"{% endif %}><header><a class="logo" href="{{ '#inicio' if enInicio else '/' }}"><img alt="{{ sitio.nombre }}" src="{{ '/assets/logo-cabecera.png' if enInicio else '/assets/logo-pie.png' }}" width="170"/></a><button class="menu-boton" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button><nav id="menu">{% for m in sitio.menu %}<a href="{{ m.enlace }}"{% if m.enlace == page.url %} aria-current="page"{% endif %}>{{ m.texto }}</a>{% endfor %}</nav></header>{{ content | safe }}<footer><a class="logo" href="{{ '#inicio' if enInicio else '/' }}"><img alt="{{ sitio.nombre }}" src="/assets/logo-pie.png" width="170" loading="lazy"/></a><span>{{ sitio.pie.frase }}{% if sitio.pie.frase and sitio.pie.derechos %}<br/>{% endif %}{{ sitio.pie.derechos | conAnio }}</span><a href="{{ '#inicio' if enInicio else '#' }}">{{ sitio.pie.volver_arriba }}</a></footer>
+<script>
+// Cabecera: se esconde al bajar y vuelve al subir. En celulares, menú hamburguesa.
+(function(){
+  var h=document.querySelector('header'),b=h.querySelector('.menu-boton'),logo=h.querySelector('.logo img'),
+      enInicio=document.body.classList.contains('home'),
+      logoClaro=logo.getAttribute('src'),logoOscuro='/assets/logo-pie.png',ultimo=window.scrollY;
+  function abierto(){return h.classList.contains('abierto')}
+  function solido(){
+    if(!enInicio)return;
+    var s=window.scrollY>40||abierto();
+    h.classList.toggle('solido',s);
+    logo.setAttribute('src',s?logoOscuro:logoClaro);
+  }
+  function cerrar(){h.classList.remove('abierto');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Abrir menú');solido()}
+  b.addEventListener('click',function(){
+    if(abierto())return cerrar();
+    h.classList.add('abierto');b.setAttribute('aria-expanded','true');b.setAttribute('aria-label','Cerrar menú');solido();
+  });
+  h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',cerrar)});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY;
+    if(!abierto())h.classList.toggle('oculto',y>ultimo&&y>h.offsetHeight);
+    ultimo=y;solido();
+  },{passive:true});
+  solido();
+})();
+</script>
 {%- if enInicio %}
 <script>
 // Enlaces viejos de la maqueta (por ejemplo /#escribir) llevan a la página nueva.

@@ -23,14 +23,14 @@
       "alt": "Escribir",
       "titulo": "Escribir*.*",
       "texto": "Escribo para entenderme, para descargar, para cuestionar. Y también por el simple placer de escribir.",
-      "enlace": "Entrar en escribir ↗"
+      "enlace": "Entrar en escribir"
     },
     "leer": {
       "imagen": "/assets/leer.jpg",
       "alt": "Leer",
       "titulo": "Leer*.*",
       "texto": "Me gusta descubrir otras formas de pensar, encontrarme en palabras ajenas y discutir mentalmente con gente que ni siquiera sabe que existo.",
-      "enlace": "Entrar en leer ↗"
+      "enlace": "Entrar en leer"
     }
   },
   "cuaderno": {
@@ -39,7 +39,7 @@
     "etiqueta": "Cuaderno abierto · Blog",
     "titulo": "Lo que voy *escribiendo.*",
     "texto": "Hay cosas que escribo para mí y otras que tengo ganas de compartir. Acá están algunas de ellas.",
-    "enlace": "Ir a los escritos ↗"
+    "enlace": "Ir a los escritos"
   },
   "sobre_mi": {
     "imagen": "/assets/sobre-mi.jpg",
@@ -47,6 +47,6 @@
     "etiqueta": "Detrás de Resaca",
     "titulo": "Soy *Paula.*",
     "texto": "Me gusta ir al trasfondo de las cosas, interpretarlas, encontrar conexiones donde en principio parecía no haberlas, compartir distintas maneras de entender algo.\n\nEntre tanto pensamiento, leo y escribo.",
-    "enlace": "Un poco más sobre mí ↗"
+    "enlace": "Un poco más sobre mí"
   }
 }

@@ -13,12 +13,12 @@
   "archivo": {
     "etiqueta": "",
     "titulo": "Lo que voy *escribiendo.*",
-    "leer": "Leer ↗"
+    "leer": "Leer"
   },
   "frase": "Me reservo el derecho\n*a cambiar de opinión.*",
   "articulo": {
-    "volver_arriba": "← Cuaderno abierto",
-    "volver_abajo": "Volver al cuaderno ↗",
+    "volver_arriba": "Cuaderno abierto",
+    "volver_abajo": "Volver al cuaderno",
     "seguir": "Seguir leyendo"
   }
 }
