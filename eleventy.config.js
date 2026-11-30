@@ -11,7 +11,7 @@ function marca(texto = "") {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/\*([^*]+)\*/g, "<i>$1</i>")
-    .replace(/\r?\n/g, "<br/>");
+    .replace(/\r?\n/g, " <br/>"); // el espacio evita que se peguen las palabras si el salto se oculta
 }
 
 // Texto plano sin las marcas (para títulos de pestaña y buscadores).
