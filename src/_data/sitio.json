@@ -1,0 +1,32 @@
+{
+  "nombre": "Resaca emocional",
+  "url": "https://resacaemocional.com",
+  "idioma": "es",
+  "menu": [
+    {
+      "texto": "Inicio",
+      "enlace": "/"
+    },
+    {
+      "texto": "Escribir",
+      "enlace": "/escribir/"
+    },
+    {
+      "texto": "Leer",
+      "enlace": "/leer/"
+    },
+    {
+      "texto": "Cuaderno abierto",
+      "enlace": "/cuaderno-abierto/"
+    },
+    {
+      "texto": "Sobre mí",
+      "enlace": "/sobre-mi/"
+    }
+  ],
+  "pie": {
+    "frase": "",
+    "volver_arriba": "Volver arriba ↑",
+    "derechos": "© {año} Resaca emocional. Todos los derechos reservados."
+  }
+}

@@ -1,0 +1,586 @@
+# Configuración del gestor de contenidos (Pages CMS · https://app.pagescms.org)
+# Cada cambio que guardes ahí se publica solo en la web en un par de minutos.
+
+media:
+  input: src/assets
+  output: /assets
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+content:
+- name: cuaderno-abierto
+  label: Cuaderno abierto (blog)
+  description: Las publicaciones del blog. Cada una tiene su propia página.
+  type: collection
+  path: src/cuaderno-abierto
+  exclude:
+  - cuaderno-abierto.11tydata.js
+  - index.njk
+  filename: '{year}-{month}-{day}-{primary}.md'
+  view:
+    fields:
+    - title
+    - date
+    - borrador
+    primary: title
+    sort:
+    - date
+    - title
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: title
+    label: Título
+    type: string
+    required: true
+  - name: date
+    label: Fecha
+    type: date
+    required: true
+  - name: resumen
+    label: Resumen
+    type: text
+    description: Una o dos líneas. Se ve en la lista del Cuaderno abierto y en los buscadores.
+  - name: nota
+    label: Nota en cursiva (opcional)
+    type: string
+    description: 'Aparece debajo del título, por ejemplo: “Del archivo de Fluyir…”.'
+  - name: borrador
+    label: Borrador
+    type: boolean
+    default: true
+    description: Mientras esté marcado, el texto no aparece en la web.
+  - name: body
+    label: Texto
+    type: rich-text
+- name: inicio
+  label: Inicio
+  description: Todos los textos e imágenes de la página de inicio.
+  type: file
+  path: src/_data/inicio.json
+  format: json
+  fields:
+  - &id001
+    name: seo
+    label: Buscadores y pestaña
+    type: object
+    fields:
+    - name: titulo
+      label: Título de la pestaña
+      type: string
+    - name: descripcion
+      label: Descripción para buscadores
+      type: text
+  - name: portada
+    label: Portada
+    type: object
+    fields:
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+    - name: boton
+      label: Botón
+      type: string
+  - name: espacio
+    label: Sobre este espacio
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+  - name: pilares
+    label: Escribir y Leer
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: escribir
+      label: Tarjeta Escribir
+      type: object
+      fields:
+      - name: imagen
+        label: Imagen
+        type: image
+      - name: alt
+        label: Descripción de la imagen
+        type: string
+        description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+      - name: titulo
+        label: Título
+        type: string
+        description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+      - name: texto
+        label: Texto
+        type: text
+      - name: enlace
+        label: Texto del enlace
+        type: string
+    - name: leer
+      label: Tarjeta Leer
+      type: object
+      fields:
+      - name: imagen
+        label: Imagen
+        type: image
+      - name: alt
+        label: Descripción de la imagen
+        type: string
+        description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+      - name: titulo
+        label: Título
+        type: string
+        description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+      - name: texto
+        label: Texto
+        type: text
+      - name: enlace
+        label: Texto del enlace
+        type: string
+  - name: cuaderno
+    label: Cuaderno abierto
+    type: object
+    fields:
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: alt
+      label: Descripción de la imagen
+      type: string
+      description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+    - name: enlace
+      label: Texto del enlace
+      type: string
+  - name: sobre_mi
+    label: Detrás de Resaca
+    type: object
+    fields:
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: alt
+      label: Descripción de la imagen
+      type: string
+      description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - &id002
+      name: texto
+      label: Texto
+      type: text
+      description: Separá los párrafos con una línea en blanco.
+    - name: enlace
+      label: Texto del enlace
+      type: string
+- name: escribir
+  label: Escribir
+  description: Página Escribir.
+  type: file
+  path: src/_data/escribir.json
+  format: json
+  fields:
+  - *id001
+  - name: portada
+    label: Portada de la página
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: alt
+      label: Descripción de la imagen
+      type: string
+      description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+  - name: frase
+    label: Frase destacada (franja rosa)
+    type: text
+    description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+  - name: entre_lineas
+    label: Entre líneas
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - *id002
+  - name: sin_filtro
+    label: Escribir sin filtro
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+      description: Separá los párrafos con una línea en blanco.
+    - &id003
+      name: entradas
+      label: Ítems
+      type: object
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+      list: true
+  - name: comparto
+    label: Lo que sí comparto
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - *id002
+    - name: enlace
+      label: Texto del enlace
+      type: string
+- name: leer
+  label: Leer
+  description: Página Leer, con la lista de libros.
+  type: file
+  path: src/_data/leer.json
+  format: json
+  fields:
+  - *id001
+  - name: portada
+    label: Portada de la página
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: alt
+      label: Descripción de la imagen
+      type: string
+      description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+  - name: sin_obligaciones
+    label: Sin obligaciones
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - *id002
+  - name: biblioteca
+    label: Mi biblioteca
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+      description: Separá los párrafos con una línea en blanco.
+    - name: libros
+      label: Libros
+      type: object
+      fields:
+      - name: titulo
+        label: Título
+        type: string
+      - name: autor
+        label: Autor/a
+        type: string
+      - name: texto
+        label: Comentario
+        type: text
+      list: true
+  - name: subrayados
+    label: Subrayados
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: text
+    - name: citas
+      label: Citas
+      type: object
+      list: true
+      fields:
+      - name: texto
+        label: Cita
+        type: text
+      - name: fuente
+        label: Libro · Autor/a
+        type: string
+  - name: frase
+    label: Frase destacada (franja rosa)
+    type: text
+    description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+  - name: maneras
+    label: Maneras de leer
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - *id003
+  - name: despues
+    label: Después de la última página
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: enlace
+      label: Texto del enlace
+      type: string
+- name: cuaderno
+  label: 'Cuaderno abierto: página'
+  description: Textos fijos de la página del blog.
+  type: file
+  path: src/_data/cuaderno.json
+  format: json
+  fields:
+  - *id001
+  - name: portada
+    label: Portada de la página
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: alt
+      label: Descripción de la imagen
+      type: string
+      description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+  - name: archivo
+    label: Archivo de textos
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: leer
+      label: Texto del enlace de cada publicación
+      type: string
+  - name: frase
+    label: Frase destacada (franja rosa)
+    type: text
+    description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+  - name: articulo
+    label: Textos de cada publicación
+    type: object
+    fields:
+    - name: volver_arriba
+      label: Enlace de arriba
+      type: string
+    - name: volver_abajo
+      label: Enlace de abajo
+      type: string
+    - name: seguir
+      label: Texto antes del título del siguiente artículo
+      type: string
+- name: sobremi
+  label: Sobre mí
+  description: Página Sobre mí.
+  type: file
+  path: src/_data/sobremi.json
+  format: json
+  fields:
+  - *id001
+  - name: portada
+    label: Portada de la página
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - name: texto
+      label: Texto
+      type: text
+    - name: imagen
+      label: Imagen
+      type: image
+    - name: alt
+      label: Descripción de la imagen
+      type: string
+      description: Para lectores de pantalla y buscadores. Puede quedar vacía si la imagen es solo decorativa.
+  - name: origen
+    label: De dónde viene todo esto
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - *id002
+  - name: frase
+    label: Frase destacada (franja rosa)
+    type: text
+    description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+  - name: despues
+    label: Lo que queda después
+    type: object
+    fields:
+    - name: etiqueta
+      label: Etiqueta
+      type: string
+    - name: titulo
+      label: Título
+      type: text
+      description: 'Para cursiva, poné las palabras entre asteriscos: *así.* Cada salto de línea se respeta.'
+    - *id002
+    - name: enlace
+      label: Texto del enlace
+      type: string
+- name: sitio
+  label: Menú, pie y datos generales
+  description: Elementos que se repiten en todas las páginas.
+  type: file
+  path: src/_data/sitio.json
+  format: json
+  fields:
+  - name: nombre
+    label: Nombre del sitio
+    type: string
+  - name: url
+    label: Dirección de la web
+    type: string
+    description: Completala cuando tengas el dominio, por ejemplo https://resacaemocional.com. Activa el mapa del sitio para Google.
+  - name: idioma
+    label: Idioma
+    type: string
+  - name: menu
+    label: Menú
+    type: object
+    fields:
+    - name: texto
+      label: Texto
+      type: string
+    - name: enlace
+      label: Enlace
+      type: string
+    list: true
+  - name: pie
+    label: Pie de página
+    type: object
+    fields:
+    - name: frase
+      label: Frase
+      type: string
+    - name: derechos
+      label: Derechos
+      type: string
+      description: '{año} se reemplaza solo por el año actual.'
+    - name: volver_arriba
+      label: Volver arriba
+      type: string

@@ -1,0 +1,11 @@
+---js
+{
+  layout: 'base.njk',
+  permalink: '/sobre-mi/',
+  eleventyComputed: {
+    seo: (d) => d.sobremi.seo,
+  },
+}
+---
+{%- set t = sobremi -%}{%- set p = t.portada -%}{%- set claseExtra = "portrait-hero" -%}
+<main class="inner" data-page="sobre">{% include "portada-pagina.njk" %}<section class="editorial">{% if t.origen.etiqueta %}<span class="eyebrow">{{ t.origen.etiqueta }}</span>{% endif %}<h2>{{ t.origen.titulo | marca | safe }}</h2>{{ t.origen.texto | parrafos | safe }}</section>{% if t.frase %}<section class="pull"><h2>{{ t.frase | marca | safe }}</h2></section>{% endif %}<section class="editorial">{% if t.despues.etiqueta %}<span class="eyebrow">{{ t.despues.etiqueta }}</span>{% endif %}<h2>{{ t.despues.titulo | marca | safe }}</h2>{{ t.despues.texto | parrafos | safe }}<a class="more" href="/cuaderno-abierto/">{{ t.despues.enlace }}</a></section></main>

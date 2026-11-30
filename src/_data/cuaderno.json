@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "titulo": "Cuaderno abierto",
+    "descripcion": "Escribo para explorar una idea, cuestionar un concepto o compartir mi manera de entender algo."
+  },
+  "portada": {
+    "etiqueta": "Cuaderno abierto · Blog",
+    "titulo": "El hermoso quilombo de *pensar por uno mismo.*",
+    "texto": "Escribo para explorar una idea, cuestionar un concepto o compartir mi manera de entender algo.\n\nNo siempre escribo para descargar. A veces, tengo algo que contar.",
+    "imagen": "/assets/cuaderno-abierto.jpg",
+    "alt": ""
+  },
+  "archivo": {
+    "etiqueta": "",
+    "titulo": "Lo que voy *escribiendo.*",
+    "leer": "Leer ↗"
+  },
+  "frase": "Me reservo el derecho\n*a cambiar de opinión.*",
+  "articulo": {
+    "volver_arriba": "← Cuaderno abierto",
+    "volver_abajo": "Volver al cuaderno ↗",
+    "seguir": "Seguir leyendo"
+  }
+}

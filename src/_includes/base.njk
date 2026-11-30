@@ -1,0 +1,40 @@
+{%- set tituloPestana = (seo.titulo | plano) if (seo.titulo and seo.titulo != sitio.nombre) else "" -%}
+<!DOCTYPE html>
+<html lang="{{ sitio.idioma }}">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>{% if tituloPestana %}{{ tituloPestana }} · {% endif %}{{ sitio.nombre }}</title>
+<meta name="description" content="{{ seo.descripcion | plano }}"/>
+<meta property="og:site_name" content="{{ sitio.nombre }}"/>
+<meta property="og:title" content="{{ tituloPestana or sitio.nombre }}"/>
+<meta property="og:description" content="{{ seo.descripcion | plano }}"/>
+<meta property="og:type" content="{{ 'article' if esArticulo else 'website' }}"/>
+<meta property="og:locale" content="es_ES"/>
+{%- if sitio.url %}
+<link rel="canonical" href="{{ page.url | absoluta(sitio.url) }}"/>
+<meta property="og:url" content="{{ page.url | absoluta(sitio.url) }}"/>
+<meta property="og:image" content="{{ (seo.imagen or '/assets/portada-home.jpg') | absoluta(sitio.url) }}"/>
+{%- endif %}
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/estilos.css" rel="stylesheet"/>
+{%- if precarga %}
+<link rel="preload" as="image" href="{{ precarga }}" fetchpriority="high"/>
+{%- endif %}
+<link href="/assets/portada-home.png" rel="icon"/>
+{%- if esArticulo %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ title | dump | safe }},"datePublished":"{{ page.date | fechaISO }}","inLanguage":"es","author":{"@type":"Person","name":"Paula"},"publisher":{"@type":"Organization","name":"{{ sitio.nombre }}"}}</script>
+{%- endif %}
+</head>
+<body{% if enInicio %} class="home"{% endif %}><header><a class="logo" href="{{ '#inicio' if enInicio else '/' }}"><img alt="{{ sitio.nombre }}" src="{{ '/assets/logo-cabecera.png' if enInicio else '/assets/logo-pie.png' }}" width="170"/></a><nav>{% for m in sitio.menu %}<a href="{{ m.enlace }}"{% if m.enlace == page.url %} aria-current="page"{% endif %}>{{ m.texto }}</a>{% endfor %}</nav></header>{{ content | safe }}<footer><a class="logo" href="{{ '#inicio' if enInicio else '/' }}"><img alt="{{ sitio.nombre }}" src="/assets/logo-pie.png" width="170" loading="lazy"/></a><span>{{ sitio.pie.frase }}{% if sitio.pie.frase and sitio.pie.derechos %}<br/>{% endif %}{{ sitio.pie.derechos | conAnio }}</span><a href="{{ '#inicio' if enInicio else '#' }}">{{ sitio.pie.volver_arriba }}</a></footer>
+{%- if enInicio %}
+<script>
+// Enlaces viejos de la maqueta (por ejemplo /#escribir) llevan a la página nueva.
+(function(){var m={escribir:'escribir/',leer:'leer/',cuaderno:'cuaderno-abierto/',sobre:'sobre-mi/',cambiar:'cuaderno-abierto/cambiar-y-permanecer/',identidad:'cuaderno-abierto/recordar-quien-sos/',fluyir:'cuaderno-abierto/todo-va-a-fluyir/'};var d=m[location.hash.slice(1)];if(d)location.replace(new URL(d,document.baseURI).href);})();
+</script>
+{%- endif %}
+</body>
+</html>

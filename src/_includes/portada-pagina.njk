@@ -1,0 +1,1 @@
+<section class="pagehero{{ ' ' + claseExtra if claseExtra }}"><div>{% if p.etiqueta %}<span class="eyebrow">{{ p.etiqueta }}</span>{% endif %}<h1>{{ p.titulo | marca | safe }}</h1>{{ p.texto | parrafos | safe }}</div><img alt="{{ p.alt }}" src="{{ p.imagen }}" fetchpriority="high"/></section>

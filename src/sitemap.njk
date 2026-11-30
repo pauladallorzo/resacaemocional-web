@@ -1,0 +1,15 @@
+---js
+{
+  permalink: (d) => (d.sitio.url ? "/sitemap.xml" : false),
+  eleventyExcludeFromCollections: true,
+}
+---
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for u in ["/", "/escribir/", "/leer/", "/cuaderno-abierto/", "/sobre-mi/"] %}
+<url><loc>{{ u | absoluta(sitio.url) }}</loc></url>
+{%- endfor %}
+{%- for a in collections.cuaderno %}
+<url><loc>{{ a.url | absoluta(sitio.url) }}</loc><lastmod>{{ a.date | fechaISO }}</lastmod></url>
+{%- endfor %}
+</urlset>

@@ -1,0 +1,9 @@
+---js
+{
+  pagination: { data: "redirecciones", size: 1, alias: "r" },
+  permalink: (d) => d.r.desde,
+  eleventyExcludeFromCollections: true,
+}
+---
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><title>{{ sitio.nombre }}</title><meta name="robots" content="noindex"/>{% if sitio.url %}<link rel="canonical" href="{{ r.hacia | absoluta(sitio.url) }}"/>{% endif %}<meta http-equiv="refresh" content="0; url={{ r.hacia }}"/><script>location.replace({{ r.hacia | url | dump | safe }}+location.hash)</script></head><body><a href="{{ r.hacia }}">{{ sitio.nombre }}</a></body></html>

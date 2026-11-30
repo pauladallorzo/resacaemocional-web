@@ -1,0 +1,10 @@
+[
+  { "desde": "/escritura.html", "hacia": "/escribir/" },
+  { "desde": "/lectura.html", "hacia": "/leer/" },
+  { "desde": "/blog.html", "hacia": "/cuaderno-abierto/" },
+  { "desde": "/sobre-mi.html", "hacia": "/sobre-mi/" },
+  { "desde": "/post-permanecer.html", "hacia": "/cuaderno-abierto/cambiar-y-permanecer/" },
+  { "desde": "/post-identidad.html", "hacia": "/cuaderno-abierto/recordar-quien-sos/" },
+  { "desde": "/post.html", "hacia": "/cuaderno-abierto/todo-va-a-fluyir/" },
+  { "desde": "/informes.html", "hacia": "/" }
+]

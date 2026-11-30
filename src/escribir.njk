@@ -1,0 +1,11 @@
+---js
+{
+  layout: 'base.njk',
+  permalink: '/escribir/',
+  eleventyComputed: {
+    seo: (d) => d.escribir.seo,
+  },
+}
+---
+{%- set t = escribir -%}{%- set p = t.portada -%}
+<main class="inner" data-page="escribir">{% include "portada-pagina.njk" %}{% if t.frase %}<section class="pull"><h2>{{ t.frase | marca | safe }}</h2></section>{% endif %}<section class="editorial">{% if t.entre_lineas.etiqueta %}<span class="eyebrow">{{ t.entre_lineas.etiqueta }}</span>{% endif %}<h2>{{ t.entre_lineas.titulo | marca | safe }}</h2>{{ t.entre_lineas.texto | parrafos | safe }}</section><section class="editorial">{% if t.sin_filtro.etiqueta %}<span class="eyebrow">{{ t.sin_filtro.etiqueta }}</span>{% endif %}<h2>{{ t.sin_filtro.titulo | marca | safe }}</h2>{{ t.sin_filtro.texto | parrafos | safe }}<div class="entries lista una-columna">{% for e in t.sin_filtro.entradas %}<div><h3>{{ e.titulo }}</h3>{{ e.texto | parrafos | safe }}</div>{% endfor %}</div></section><section class="editorial cierre">{% if t.comparto.etiqueta %}<span class="eyebrow">{{ t.comparto.etiqueta }}</span>{% endif %}<h2>{{ t.comparto.titulo | marca | safe }}</h2>{{ t.comparto.texto | parrafos | safe }}<a class="more" href="/cuaderno-abierto/">{{ t.comparto.enlace }}</a></section></main>

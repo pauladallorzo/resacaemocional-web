@@ -1,0 +1,5 @@
+---
+layout: base.njk
+esArticulo: true
+---
+<main class="inner article" data-page="{{ page.fileSlug }}"><section class="editorial"><a class="more" href="/cuaderno-abierto/">{{ cuaderno.articulo.volver_arriba }}</a><p class="eyebrow"><time datetime="{{ page.date | fechaISO }}">{{ page.date | fecha }}</time></p><h1>{{ title }}</h1>{% if nota %}<p class="archive">{{ nota }}</p>{% endif %}{{ content | safe }}<hr/>{%- set siguiente = (collections.cuaderno | getNextCollectionItem) or (collections.cuaderno | first) -%}{% if siguiente and siguiente.url != page.url %}<p><a class="more" href="{{ siguiente.url }}">{{ cuaderno.articulo.seguir }}: {{ siguiente.data.title }} ↗</a></p>{% endif %}<a class="more" href="/cuaderno-abierto/">{{ cuaderno.articulo.volver_abajo }}</a></section></main>

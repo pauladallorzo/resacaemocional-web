@@ -1,0 +1,12 @@
+---js
+{
+  layout: 'base.njk',
+  permalink: '/cuaderno-abierto/',
+  eleventyExcludeFromCollections: true,
+  eleventyComputed: {
+    seo: (d) => d.cuaderno.seo,
+  },
+}
+---
+{%- set t = cuaderno -%}{%- set p = t.portada -%}
+<main class="inner" data-page="cuaderno">{% include "portada-pagina.njk" %}<section class="editorial">{% if t.archivo.etiqueta %}<span class="eyebrow">{{ t.archivo.etiqueta }}</span>{% endif %}<h2>{{ t.archivo.titulo | marca | safe }}</h2><div class="postlist">{% for a in collections.cuaderno %}<a href="{{ a.url }}"><span class="eyebrow">{{ a.date | mesAnio }}</span><h3>{{ a.data.title }}</h3><p>{{ a.data.resumen }}</p><span class="more">{{ t.archivo.leer }}</span></a>{% endfor %}</div></section>{% if t.frase %}<section class="pull"><h2>{{ t.frase | marca | safe }}</h2></section>{% endif %}</main>

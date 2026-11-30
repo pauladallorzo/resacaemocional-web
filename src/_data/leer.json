@@ -1,0 +1,102 @@
+{
+  "seo": {
+    "titulo": "Leer",
+    "descripcion": "Creo que a todos nos gusta leer, aunque algunos crean que no. La cuestión es encontrar ese libro que no podés soltar y sorprenderte buscando cualquier momento del día para seguir leyéndolo."
+  },
+  "portada": {
+    "etiqueta": "Leer",
+    "titulo": "Tengo una *teoría.*",
+    "texto": "Creo que a todos nos gusta leer, aunque algunos crean que no. La cuestión es encontrar ese libro que no podés soltar y sorprenderte buscando cualquier momento del día para seguir leyéndolo.",
+    "imagen": "/assets/leer.jpg",
+    "alt": ""
+  },
+  "sin_obligaciones": {
+    "etiqueta": "",
+    "titulo": "Leé lo que *se te cante.*",
+    "texto": "No todos disfrutamos del mismo tipo de libros, ni nos gustan siempre las mismas cosas. Creo que nuestros intereses, las circunstancias en las que leemos y el momento de vida en el que estamos tienen mucho que ver con eso.\n\nHay libros que dejé por la mitad y que, años después, no pude soltar. Y otros que me encantaron en su momento y que hoy no entiendo por qué me gustaron tanto.\n\nNo tiene que ser el clásico que hay que leer ni el libro que todo el mundo recomienda. Dejá que te lleve la curiosidad."
+  },
+  "biblioteca": {
+    "etiqueta": "Biblioteca",
+    "titulo": "Algunos de los *míos.*",
+    "texto": "Libros que tengo ganas de compartir, me hayan gustado o no.",
+    "libros": [
+      {
+        "titulo": "La sombra del viento",
+        "autor": "Carlos Ruiz Zafón",
+        "texto": "Libros, secretos y una Barcelona de posguerra. Es una historia que te atrapa: no podés parar de leerla y, a la vez, no querés que se termine."
+      },
+      {
+        "titulo": "Todos quieren a Daisy Jones",
+        "autor": "Taylor Jenkins Reid",
+        "texto": "El ascenso y la caída de una banda de rock de los setenta, contado como si fueran entrevistas. La forma en que está escrito hace que te olvides de que es ficción. Y como en la vida real, muestra que a veces conseguir lo que tanto deseamos no significa que sepamos sostenerlo."
+      },
+      {
+        "titulo": "El precio de no ser tú",
+        "autor": "Pablo André Hodel",
+        "texto": "Cuestiona lo que repetimos sin pensar y la costumbre de mirar las cosas desde un solo lugar. Invita a revisar cuánto de lo que creemos propio responde a lo que aprendimos para encajar, y a asumir la responsabilidad de seguir sosteniéndolo o no."
+      },
+      {
+        "titulo": "El camino del artista",
+        "autor": "Julia Cameron",
+        "texto": "Parte de una idea simple: la creatividad es de todos, sin importar a qué te dediques. Propone herramientas para recuperarla. La que más me sirvió fue la de las páginas matutinas: tres páginas escritas a mano apenas te levantás, sin pensar en lo que ponés. A mí me abrieron una puerta que tenía cerrada: ahí acepté que me gustaba escribir. Todavía las hago."
+      },
+      {
+        "titulo": "El poder del ahora",
+        "autor": "Eckhart Tolle",
+        "texto": "Habla de vivir en el presente, pero sentí que lo hacía desde un pedestal. Me quedé con algunas de las ideas que plantea, aunque el autor me pareció bastante pedante y su discurso repetitivo me terminó hartando."
+      },
+      {
+        "titulo": "Muchas vidas, muchos maestros",
+        "autor": "Brian Weiss",
+        "texto": "Un psiquiatra cuenta cómo, en sesiones de terapia, una paciente empieza a recordar vidas pasadas. Me gustó mucho la historia y, sobre todo, cómo el autor relata su propio descubrimiento de algo que ni siquiera estaba buscando."
+      }
+    ]
+  },
+  "subrayados": {
+    "etiqueta": "",
+    "titulo": "Subrayados.",
+    "texto": "",
+    "citas": [
+      {
+        "texto": "… a veces la única manera de aprender es vivir.",
+        "fuente": "La biblioteca de la medianoche · Matt Haig"
+      },
+      {
+        "texto": "… la vida es más cambiante de lo que pensaba. Quiero decir que una vida puede ser desgraciada durante mucho tiempo y luego ser feliz. No es solo una cosa o la otra; no está anclada a un raíl llamado «personalidad» y tiene que seguir por ahí hasta el final. Pero yo antes creía que sí.",
+        "fuente": "Dónde estás, mundo bello · Sally Rooney"
+      },
+      {
+        "texto": "Cambiar es pensar más allá de cómo nos sentimos.",
+        "fuente": "Deja de ser tú · Joe Dispenza"
+      }
+    ]
+  },
+  "frase": "A veces somos nosotros\n*en palabras ajenas.*",
+  "maneras": {
+    "etiqueta": "",
+    "titulo": "Mis manías *de lectora.*",
+    "entradas": [
+      {
+        "titulo": "Dejar huella",
+        "texto": "Subrayo, doblo hojas, escribo en los márgenes. Me gusta volver a abrir un libro y encontrarme con lo que me llamó la atención en otro momento de mi vida."
+      },
+      {
+        "titulo": "Dejar libros por la mitad",
+        "texto": "Si un libro no me engancha, lo dejo. A veces no es el libro, es el momento. Pero si intuyo que tiene algo para mí, le doy un poco más de tiempo."
+      },
+      {
+        "titulo": "Varios a la vez",
+        "texto": "Suelo tener más de un libro empezado. No todos los días tengo ganas de leer sobre lo mismo, y me gusta poder elegir."
+      },
+      {
+        "titulo": "Leer sin contar",
+        "texto": "No sé cuántos libros leo al año, porque no quiero convertir algo que me da placer en una obligación."
+      }
+    ]
+  },
+  "despues": {
+    "etiqueta": "",
+    "titulo": "Después de la *última página.*",
+    "enlace": "Ir a Cuaderno abierto ↗"
+  }
+}

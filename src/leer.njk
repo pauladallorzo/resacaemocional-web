@@ -1,0 +1,11 @@
+---js
+{
+  layout: 'base.njk',
+  permalink: '/leer/',
+  eleventyComputed: {
+    seo: (d) => d.leer.seo,
+  },
+}
+---
+{%- set t = leer -%}{%- set p = t.portada -%}
+<main class="inner" data-page="leer">{% include "portada-pagina.njk" %}<section class="editorial">{% if t.sin_obligaciones.etiqueta %}<span class="eyebrow">{{ t.sin_obligaciones.etiqueta }}</span>{% endif %}<h2>{{ t.sin_obligaciones.titulo | marca | safe }}</h2>{{ t.sin_obligaciones.texto | parrafos | safe }}</section><section class="editorial">{% if t.biblioteca.etiqueta %}<span class="eyebrow">{{ t.biblioteca.etiqueta }}</span>{% endif %}<h2>{{ t.biblioteca.titulo | marca | safe }}</h2>{{ t.biblioteca.texto | parrafos | safe }}<div class="entries lista libros">{% for l in t.biblioteca.libros %}<div><p class="eyebrow autor">{{ l.autor }}</p><h3>{{ l.titulo }}</h3>{{ l.texto | parrafos | safe }}</div>{% endfor %}</div></section>{% if t.frase %}<section class="pull"><h2>{{ t.frase | marca | safe }}</h2></section>{% endif %}<div class="banda-oscura"><section class="editorial">{% if t.subrayados.etiqueta %}<span class="eyebrow">{{ t.subrayados.etiqueta }}</span>{% endif %}<h2>{{ t.subrayados.titulo | marca | safe }}</h2>{{ t.subrayados.texto | parrafos | safe }}<div class="entries lista citas">{% for c in t.subrayados.citas %}<div><p class="archive">{{ c.texto }}</p><p class="eyebrow">{{ c.fuente }}</p></div>{% endfor %}</div></section></div><section class="editorial">{% if t.maneras.etiqueta %}<span class="eyebrow">{{ t.maneras.etiqueta }}</span>{% endif %}<h2>{{ t.maneras.titulo | marca | safe }}</h2><div class="entries lista una-columna">{% for e in t.maneras.entradas %}<div><h3>{{ e.titulo }}</h3>{{ e.texto | parrafos | safe }}</div>{% endfor %}</div></section><section class="editorial cierre">{% if t.despues.etiqueta %}<span class="eyebrow">{{ t.despues.etiqueta }}</span>{% endif %}<h2>{{ t.despues.titulo | marca | safe }}</h2><a class="more" href="/cuaderno-abierto/">{{ t.despues.enlace }}</a></section></main>

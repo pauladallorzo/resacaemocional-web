@@ -1,0 +1,25 @@
+{
+  "seo": {
+    "titulo": "Sobre mí",
+    "descripcion": "Pienso mucho, le doy vueltas a casi todo. Me gusta descubrir otras maneras de entender las cosas y encontrar conexiones entre temas que aparentemente no tienen nada que ver."
+  },
+  "portada": {
+    "etiqueta": "Sobre mí",
+    "titulo": "Soy *Paula.*",
+    "texto": "Pienso mucho, le doy vueltas a casi todo. Me gusta descubrir otras maneras de entender las cosas y encontrar conexiones entre temas que aparentemente no tienen nada que ver.\n\nBusco la coherencia, pero no siempre me sale. Me contradigo, me cuestiono a mí misma y me permito cambiar de opinión.\n\nVivo muchas cosas con intensidad, incluso las que desde afuera pueden parecer insignificantes. A veces disfruto mucho de eso y otras veces me agota.",
+    "imagen": "/assets/sobre-mi.jpg",
+    "alt": "Mirando el mar desde la ventana del tren"
+  },
+  "origen": {
+    "etiqueta": "",
+    "titulo": "Entre libros y cuadernos.",
+    "texto": "Los libros están en mi vida desde que soy chica. Fueron placer y también refugio, cuando mi mundo real no estaba tan bueno. Con los años fui descubriendo que, además de perderme en otras historias, podía encontrar otras maneras de entender la mía y cuestionar lo que creía saber.\n\nLa escritura llegó después. Siempre pensé que escribir era cosa de unos pocos afortunados, hasta que un libro (oh, «casualidad») me hizo pensar: ¿y si sí? Llegaron los talleres, las ganas de dejarlos más de una vez, la incomodidad de mostrar lo que escribía y, más tarde, mis cuadernos: mi gran cable a tierra. Entre todo eso fui descubriendo cuánto disfrutaba de escribir. Y lo que más me costó fue dejar de preguntarme si era buena haciéndolo y empezar a darle importancia a las ganas que tenía de hacerlo."
+  },
+  "frase": "",
+  "despues": {
+    "etiqueta": "Resaca emocional",
+    "titulo": "Letra *chica.*",
+    "texto": "Comparto lo que pienso, lo que siento y mi manera de interpretar las cosas. A veces sale profundo. A veces sale falopa. Las dos cosas tienen lugar acá.\n\nOjalá nos permitamos cuestionar un poco más lo que escuchamos y juzgar un poco menos lo que sentimos.\n\nNo hay una manera correcta de vivir. Acá tampoco vamos a inventarla.",
+    "enlace": "Ir a Cuaderno abierto ↗"
+  }
+}

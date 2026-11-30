@@ -1,0 +1,15 @@
+---js
+{
+  layout: 'base.njk',
+  enInicio: true,
+  permalink: '/',
+  eleventyComputed: {
+    seo: (d) => d.inicio.seo,
+    precarga: (d) => d.inicio.portada.imagen,
+  },
+}
+---
+{%- set t = inicio -%}
+<main data-page="inicio"><section class="hero" id="inicio" style="background-image:linear-gradient(90deg,rgba(15,28,32,.78),rgba(15,28,32,.25) 55%,transparent 80%),url({{ t.portada.imagen | url }})"><div>{% if t.portada.etiqueta %}<span class="eyebrow">{{ t.portada.etiqueta }}</span>{% endif %}<h1>{{ t.portada.titulo | marca | safe }}</h1>{{ t.portada.texto | parrafos | safe }}<a class="btn" href="{{ (collections.cuaderno | first).url if collections.cuaderno.length else '/cuaderno-abierto/' }}">{{ t.portada.boton }}</a></div></section><section class="intro">{% if t.espacio.etiqueta %}<span class="eyebrow">{{ t.espacio.etiqueta }}</span>{% endif %}<h2>{{ t.espacio.titulo | marca | safe }}</h2>{{ t.espacio.texto | parrafos | safe }}</section><section class="section" id="universo">{% if t.pilares.etiqueta %}<span class="eyebrow">{{ t.pilares.etiqueta }}</span>{% endif %}<h2>{{ t.pilares.titulo | marca | safe }}</h2><div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))">
+{%- for clave in ["escribir", "leer"] %}{% set c = t.pilares[clave] %}<article class="tile"><img alt="{{ c.alt }}" src="{{ c.imagen }}" loading="lazy" decoding="async"/><h3>{{ c.titulo | marca | safe }}</h3><p>{{ c.texto }}</p><a class="more" href="/{{ clave }}/">{{ c.enlace }}</a></article>{% endfor -%}
+</div></section><section class="pink"><img alt="{{ t.cuaderno.alt }}" src="{{ t.cuaderno.imagen }}" loading="lazy" decoding="async"/><div>{% if t.cuaderno.etiqueta %}<span class="eyebrow">{{ t.cuaderno.etiqueta }}</span>{% endif %}<h2>{{ t.cuaderno.titulo | marca | safe }}</h2><p>{{ t.cuaderno.texto }}</p><a class="more" href="/cuaderno-abierto/">{{ t.cuaderno.enlace }}</a></div></section><section class="dark portrait-home" id="home-sobre"><div>{% if t.sobre_mi.etiqueta %}<span class="eyebrow">{{ t.sobre_mi.etiqueta }}</span>{% endif %}<h2>{{ t.sobre_mi.titulo | marca | safe }}</h2></div><div>{{ t.sobre_mi.texto | parrafos | safe }}<a class="more" href="/sobre-mi/">{{ t.sobre_mi.enlace }}</a></div><img alt="{{ t.sobre_mi.alt }}" class="home-portrait" src="{{ t.sobre_mi.imagen }}" loading="lazy" decoding="async"/></section></main>

@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "titulo": "Resaca emocional",
+    "descripcion": "Lo que me descoloca, lo que me entusiasma, lo que me tiene harta y todo eso que me sigue dando vueltas al día siguiente."
+  },
+  "portada": {
+    "imagen": "/assets/portada-home.jpg",
+    "etiqueta": "",
+    "titulo": "La resaca\nque deja\n*lo vivido.*",
+    "texto": "Lo que me descoloca, lo que me entusiasma, lo que me tiene harta y todo eso que me sigue dando vueltas al día siguiente.\n\nEntre libros, cuadernos y mates.",
+    "boton": "Leer lo último"
+  },
+  "espacio": {
+    "etiqueta": "Sobre este espacio",
+    "titulo": "Sin editarme *tanto.*",
+    "texto": "Quiero hacer más de lo que disfruto. Leer, escribir, crear, descubrir cosas nuevas y compartirlas. Explorar mis intereses, dejarme llevar por lo que me genera curiosidad y ver qué sale de todo eso.\n\nResaca Emocional nace de las ganas de tener un lugar donde pueda ser yo sin editarme constantemente."
+  },
+  "pilares": {
+    "etiqueta": "",
+    "titulo": "Un poco de criterio propio, *por favor.*",
+    "escribir": {
+      "imagen": "/assets/escribir.jpg",
+      "alt": "Escribir",
+      "titulo": "Escribir*.*",
+      "texto": "Escribo para entenderme, para descargar, para cuestionar. Y también por el simple placer de escribir.",
+      "enlace": "Entrar en escribir ↗"
+    },
+    "leer": {
+      "imagen": "/assets/leer.jpg",
+      "alt": "Leer",
+      "titulo": "Leer*.*",
+      "texto": "Me gusta descubrir otras formas de pensar, encontrarme en palabras ajenas y discutir mentalmente con gente que ni siquiera sabe que existo.",
+      "enlace": "Entrar en leer ↗"
+    }
+  },
+  "cuaderno": {
+    "imagen": "/assets/cuaderno-abierto.jpg",
+    "alt": "Luz entrando por una ventana abierta",
+    "etiqueta": "Cuaderno abierto · Blog",
+    "titulo": "Lo que voy *escribiendo.*",
+    "texto": "Hay cosas que escribo para mí y otras que tengo ganas de compartir. Acá están algunas de ellas.",
+    "enlace": "Ir a los escritos ↗"
+  },
+  "sobre_mi": {
+    "imagen": "/assets/sobre-mi.jpg",
+    "alt": "Mirando el mar desde la ventana del tren",
+    "etiqueta": "Detrás de Resaca",
+    "titulo": "Soy *Paula.*",
+    "texto": "Me gusta ir al trasfondo de las cosas, interpretarlas, encontrar conexiones donde en principio parecía no haberlas, compartir distintas maneras de entender algo.\n\nEntre tanto pensamiento, leo y escribo.",
+    "enlace": "Un poco más sobre mí ↗"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "seo": {
+    "titulo": "Escribir",
+    "descripcion": "Hay cosas que no sé decir hasta que las escribo, y otras que escribo justamente porque no las quiero decir en voz alta. A veces empiezo a escribir sobre algo y termino descubriendo que lo que me pasaba era otra cosa."
+  },
+  "portada": {
+    "etiqueta": "Escribir",
+    "titulo": "Escribo para *respirar.*",
+    "texto": "Hay cosas que no sé decir hasta que las escribo, y otras que escribo justamente porque no las quiero decir en voz alta. A veces empiezo a escribir sobre algo y termino descubriendo que lo que me pasaba era otra cosa.\n\nLo que queda en el papel sale crudo, desordenado, sin censura.",
+    "imagen": "/assets/escribir.jpg",
+    "alt": ""
+  },
+  "frase": "La escritura me rescata *de la asfixia de lo no dicho,* que es mucho.",
+  "entre_lineas": {
+    "etiqueta": "Entre líneas",
+    "titulo": "Depende del día.",
+    "texto": "A veces escribo para vaciar la cabeza, bajar el pensamiento compulsivo. Otras, para entender qué estoy sintiendo.\n\nTambién escribo sobre lo que me incomoda, lo que creo y lo que ya no sé si creo.\n\nPongo en el papel lo que no me animo a admitir en voz alta. No solo lo que me cuesta decirle a un otro: también lo que pienso o siento y prefiero no mostrar, porque me siento expuesta.\n\nAhí me permito ser todo lo negativa que quiero. O desear en grande, aunque parezca falopa.\n\nHay días en los que escribo porque algo me entusiasma, porque tengo ganas de ampliar una idea y ver hasta dónde me lleva. A veces, por el simple placer de jugar con las palabras.\n\nEncuentro en la escritura un lugar donde estar cuando ni yo me entiendo.\n\nMe ordena por dentro. Al buscar las palabras, algo se acomoda. A veces, escribiendo, conecto cosas que pensando no me salían.\n\nEs un rato para mí, para conectar conmigo. Algunos meditan, yo escribo."
+  },
+  "sin_filtro": {
+    "etiqueta": "Cuaderno personal",
+    "titulo": "Escribir sin filtro.",
+    "texto": "Te comparto lo que me sirve cuando escribo para mí. No es buscar textos de escritura prolija, es darle rienda suelta a la expresión.",
+    "entradas": [
+      {
+        "titulo": "Dejar los errores donde están",
+        "texto": "La palabra que no era, el paréntesis abierto, la letra cambiada. Cuando frenás a corregir, ponés la atención en cómo lo estás diciendo y no en lo que está saliendo."
+      },
+      {
+        "titulo": "Cerrar sin releer",
+        "texto": "Releer en caliente te devuelve a lo que acabás de sacar. Podés volver a esas palabras cuando quieras, pero dejalas reposar. Y si no las volvés a leer nunca más, ya cumplieron su función."
+      },
+      {
+        "titulo": "Escribir solo para vos",
+        "texto": "Si mientras escribís pensás en qué pensaría alguien al leerte, ya hay alguien más en la hoja. Cuando escribís solo para vos, no tenés que justificar lo que pensás ni lo que sentís. Y ahí suele aparecer justo lo que necesitaba salir."
+      },
+      {
+        "titulo": "Empezar por donde sea",
+        "texto": "Cualquier cosa sirve para arrancar. Y si no tenés de dónde agarrarte, escribí justamente eso: que no sabés qué escribir. A veces, a partir de ahí, el resto sale solo, hacia un lugar que no esperabas. Otras tantas no pasás de ahí, y también está bien."
+      }
+    ]
+  },
+  "comparto": {
+    "etiqueta": "Textos propios",
+    "titulo": "De mi puño y *letra.*",
+    "texto": "",
+    "enlace": "Ir a Cuaderno abierto ↗"
+  }
+}
