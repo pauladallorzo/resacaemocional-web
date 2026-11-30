@@ -90,3 +90,25 @@ header.abierto nav{display:flex}
 .more.volver::after{content:none}
 .more.volver::before{margin-right:10px;transform:scaleX(-1)}
 .more.volver:hover::before{transform:scaleX(-1) translateX(4px)}
+/* Ajustes de diseño (30 nov 2026, segunda tanda) */
+/* Secciones de texto a todo el ancho, con el contenido en un contenedor de 1180 px. */
+.inner:not(.article) .editorial{max-width:none;margin:0;padding:80px max(7%,calc((100% - 1180px)/2))}
+/* Separación entre secciones: alternan dos tonos de fondo. */
+.inner:not(.article)>.editorial:nth-child(even){background:#F2ECE3}
+/* En computadora: título a la izquierda y texto a la derecha, para aprovechar el ancho. */
+@media(min-width:1000px){
+.inner:not(.article) .editorial{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:80px;row-gap:0;align-items:start}
+.inner:not(.article) .editorial>*{grid-column:2}
+.inner:not(.article) .editorial>.eyebrow{grid-column:1;grid-row:1}
+.inner:not(.article) .editorial>h2{grid-column:1;grid-row:2/span 40;margin-top:14px}
+.inner:not(.article) .editorial>p:first-of-type,.inner:not(.article) .editorial>.eyebrow+h2+*{margin-top:0}
+.inner:not(.article) .editorial p{max-width:680px}
+.inner:not(.article) .editorial.cierre{padding-top:80px;align-items:end}
+.inner:not(.article) .editorial.cierre>.more{grid-row:2;justify-self:start;align-self:end;margin-bottom:8px}
+}
+/* Home: las fotos de Escribir y Leer más chicas y el bloque más contenido. */
+main[data-page="inicio"] #universo{padding-left:max(6%,calc((100% - 1180px)/2));padding-right:max(6%,calc((100% - 1180px)/2))}
+main[data-page="inicio"] #universo .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:60px}
+main[data-page="inicio"] #universo .tile img{aspect-ratio:3/2}
+@media(min-width:761px){main[data-page="inicio"] #universo .tile img{max-height:360px}}
+@media(max-width:760px){main[data-page="inicio"] #universo .cards{grid-template-columns:1fr;gap:40px}}
