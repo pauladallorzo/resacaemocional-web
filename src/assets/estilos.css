@@ -115,3 +115,5 @@ main[data-page="inicio"] #universo .tile img{aspect-ratio:3/2}
 @media(min-width:1000px){.inner:not(.article) .editorial>p{margin:0 0 15px}.inner:not(.article) .editorial>.entries{margin-top:20px}.inner:not(.article) .editorial p{max-width:none}}
 @media(min-width:1000px){.inner:not(.article) .editorial.cierre>h2{grid-row:2}.inner:not(.article) .editorial.cierre>.more{grid-row:2;align-self:center;margin:0}}
 @media(min-width:1000px){.inner:not(.article) .editorial:not(.cierre)>.eyebrow{grid-row:1/span 40}.inner:not(.article) .editorial:not(.cierre)>h2{grid-row:1/span 40;margin-top:34px}.inner:not(.article) .editorial:not(.cierre)>h2:first-child{margin-top:0}.inner:not(.article) .editorial>*:not(.eyebrow):not(h2){grid-row:auto}}
+/* Footer: línea fina arriba, al ancho del contenido. */
+footer{margin:0 max(6%,calc((100% - 1180px)/2));padding:30px 0;border-top:1px solid #263B4333}
